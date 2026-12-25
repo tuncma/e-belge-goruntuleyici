@@ -7,6 +7,7 @@ using System.IO;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using Microsoft.Web.WebView2.Core;
 
 namespace e_goruntuleyici
 {
@@ -43,7 +44,11 @@ namespace e_goruntuleyici
             try
             {
                 if (webViewFatura.CoreWebView2 == null)
-                    await webViewFatura.EnsureCoreWebView2Async();
+                {
+                    string userDataFolder = Path.Combine(Path.GetTempPath(), "e-goruntuleyici_WebView2");
+                    CoreWebView2Environment env = await CoreWebView2Environment.CreateAsync(null, userDataFolder);
+                    await webViewFatura.EnsureCoreWebView2Async(env);
+                }
 
                 string htmlSonuc = FaturaIslemleri.XmldenHtmlUret(dosyaYolu);
 
