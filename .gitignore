@@ -1,0 +1,19 @@
+# Build outputs
+bin/
+obj/
+out/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet / Packages
+packages/
+*.nupkg
+
+# Logs & Temp
+*.log
+*.tmp

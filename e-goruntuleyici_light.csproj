@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <AssemblyName>e-goruntuleyici</AssemblyName>
+    <RootNamespace>e_goruntuleyici</RootNamespace>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>latest</LangVersion>
+    <ApplicationIcon>goruntuleyici.ico</ApplicationIcon>
+    <PlatformTarget>x64</PlatformTarget>
+    <Product>e-Belge Görüntüleyici</Product>
+    <Authors>Tunç Macarcıkoğlu</Authors>
+    <AssemblyTitle>e-Fatura / e-Arşiv / e-İrsaliye XML Görüntüleyici</AssemblyTitle>
+    <Description>e-Fatura / e-Arşiv / e-İrsaliye XML Görüntüleyici</Description>
+    <Copyright>Copyright © 2026 Tunç Macarcıkoğlu</Copyright>
+    <Version>1.0.0</Version>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="goruntuleyici.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.3650.58" />
+    <PackageReference Include="Costura.Fody" Version="6.0.0">
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+  </ItemGroup>
+
+</Project>
